@@ -1,0 +1,399 @@
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+}
+
+.container {
+  width: min(1200px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #6366f1;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.subtitle {
+  margin: 0;
+  color: #475569;
+  max-width: 700px;
+}
+
+.counter-card {
+  min-width: 180px;
+  padding: 20px;
+  border-radius: 24px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.counter-card span {
+  display: block;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.counter-card strong {
+  font-size: 2rem;
+}
+
+.form-section {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.form-section h2 {
+  margin-top: 0;
+}
+
+.tour-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tour-form input {
+  flex: 1;
+  min-width: 280px;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  font-size: 1rem;
+}
+
+.tour-form button {
+  border: none;
+  background: #0f172a;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tour-form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.success-message {
+  color: #166534;
+  margin-top: 12px;
+}
+
+.error-message {
+  color: #b91c1c;
+  margin-top: 12px;
+}
+
+.tour-list {
+  display: grid;
+  gap: 20px;
+}
+
+.tour-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  padding: 24px;
+}
+
+.tour-header {
+  margin-bottom: 16px;
+}
+
+.tour-id {
+  margin: 0 0 6px;
+  color: #6366f1;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.tour-header h2 {
+  margin: 0 0 12px;
+  font-size: 1.6rem;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  transform: scale(1.03);
+}
+
+.section-block {
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.section-block h3 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+}
+
+.section-block ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.section-block li {
+  margin-bottom: 8px;
+  color: #334155;
+}
+
+.section-block p {
+  margin: 0;
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .counter-card {
+    width: 100%;
+  }
+
+  .tour-form {
+    flex-direction: column;
+  }
+
+  .tour-form input,
+  .tour-form button {
+    width: 100%;
+  }
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid button {
+  padding: 12px 14px;
+  border-radius: 14px;
+  font-size: 1rem;
+}
+
+.form-grid input,
+.form-grid select {
+  border: 1px solid #cbd5e1;
+}
+
+.form-grid button {
+  border: none;
+  background: #0f172a;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.action-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.edit-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.edit-btn:hover {
+  background: #1d4ed8;
+}
+
+.secondary-btn {
+  background: #475569 !important;
+  color: white;
+}
+
+.secondary-btn:hover {
+  background: #334155 !important;
+}
+
+.full-form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-block {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 16px;
+}
+
+.block-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.block-header h3 {
+  margin: 0;
+}
+
+.item-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.item-card input,
+.item-card select {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+.add-btn {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.add-btn:hover {
+  background: #15803d;
+}
+
+.remove-btn {
+  background: #e11d48;
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.remove-btn:hover {
+  background: #be123c;
+}
+
+.action-panel {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.action-panel button {
+  border: none;
+  padding: 12px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  background: #0f172a;
+  color: white;
+}
+
+.action-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.edit-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.edit-btn:hover {
+  background: #1d4ed8;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+.secondary-btn {
+  background: #475569 !important;
+  color: white;
+}
+
+.secondary-btn:hover {
+  background: #334155 !important;
+}
